@@ -1,0 +1,41 @@
+
+.card-grid{
+    display: grid;
+    max-width: 1280px;
+    margin: auto;
+    grid-template-columns: repeat(3,1fr);
+    grid-template-rows: repeat(3,1fr);
+}
+.card{
+    background-color: rgb(250, 247, 247);
+    box-shadow:5px 5px 5px  rgb(20, 19, 19);
+    width: 400px;
+    height: 400px;
+    margin: 10px;
+}
+.pokeImg{
+   /* width: 250px; */
+   height: 300px;
+   object-fit: cover;
+   width: 100%;
+}
+.pokeName{
+    text-align: center;
+    font-size: 2.5rem;
+}
+@media only screen and (min-width:200px) and (max-width:575px){
+    .card-grid{
+    grid-template-columns: repeat(1,1fr);
+    grid-template-rows: repeat(1,1fr);
+    
+    
+}
+}
+@media only screen and (min-width:576px) and (max-width:991px){
+    .card-grid{
+    grid-template-columns: repeat(2,1fr);
+    grid-template-rows: repeat(2,1fr);
+    
+    
+}
+}
